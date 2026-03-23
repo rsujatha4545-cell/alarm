@@ -1,0 +1,221 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    transition: 0.3s;
+}
+
+.main-class {
+    width: 280px;
+    padding: 25px;
+    border-radius: 20px;
+    background-color:gray;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.live-clock {
+    font-size: 32px;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+.btn-theme {
+    background-color: #555;
+    color: white;
+}
+
+.btn-set {
+    background-color: #28a745;
+    color: #000;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: lightblue;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.alarm-card {
+    width: 320px;
+    background: #1e1e1e;
+    border-radius: 25px;
+    padding: 24px;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+.line-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 52px;
+    color: #28a745;
+    font-family: 'Courier New', monospace;
+}
+
+.ampm-toggle {
+    font-size: 22px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.slot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80px;
+    cursor: pointer;
+}
+
+.underline {
+    width: 80%;
+    height: 2px;
+    background: #555;
+    margin-top: 5px;
+}
+
+.slot.active .underline {
+    background: #28a745;
+    height: 3px;
+}
+
+#display-area {
+    height: 230px;
+    margin: 20px 0;
+    position: relative;
+}
+
+.clock-face {
+    width: 190px;
+    height: 190px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+    margin: 0 auto;
+    position: relative;
+    border: 2px solid #555;
+}
+
+.hand {
+    position: absolute;
+    width: 3px;
+    height: 75px;
+    background: #28a745;
+    top: 20px;
+    left: 50%;
+    transform-origin: bottom;
+    transition: 0.4s;
+}
+
+.number {
+    position: absolute;
+    font-size: 15px;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#numpad {
+    display: none;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.key {
+    background: rgba(128,128,128,0.2);
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #444;
+}
+
+.footer-left, .footer-right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.footer button {
+    background: none;
+    border: none;
+    color: #28a745;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.icon-btn {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    color: #888 ;
+}
+
+.clear-btn {
+    color: #ff4444 ;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .main-class {
+    background-color: #252525;
+}
+
+.dark-mode .line-3, 
+.dark-mode .hand, 
+.dark-mode .footer button, 
+.dark-mode #okKey,
+.dark-mode .slot.active .underline {
+    color: #00ff88;
+    background-color: transparent;
+}
+
+.dark-mode .slot.active .underline {
+    background-color: #2b00ff;
+}
+
+.dark-mode .btn-set {
+    background-color: #00ff88;
+}
